@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://databreach-hm8h.onrender.com/$1"
+    }
+  ]
+}
